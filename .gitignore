@@ -1,0 +1,24 @@
+# --- Secrets --- #
+# Ignore the file containing environment variables and API keys.
+# This is the most important line in this file for security.
+.env
+
+# --- Dependencies --- #
+# Ignore the Python virtual environment folder.
+venv/
+
+# --- Python Cache --- #
+# Ignore Python's generated cache and bytecode files.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Editor/IDE Config --- #
+# Ignore configuration folders from popular editors like VSCode and JetBrains.
+.vscode/
+.idea/
+
+# --- OS Specific --- #
+# Ignore macOS generated files.
+.DS_Store
